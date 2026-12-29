@@ -1,0 +1,132 @@
+[
+  {
+    "route_id": "route_yunnan_spring_festival_demo",
+    "title": "2027 春节滇西（腾冲—芒市—瑞丽）8 天 7 晚家庭自驾示范线路（脱敏）",
+    "date_range": {
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-13",
+      "nights": 7,
+      "holiday_tags": ["spring_festival", "lunar_new_year_day1_to_day8"]
+    },
+    "traveler_profile": {
+      "adults": 3,
+      "age_band": "middle_aged_and_young_adult",
+      "fitness_level": "moderate",
+      "taboo_tags": ["avoid_solemn_memorial_on_cny_day1", "avoid_consecutive_high_sulfur_soaking"]
+    },
+    "hub_constraints": {
+      "route_type": "open_jaw_zero_backtrack",
+      "outbound_hub": "SHA_T2 -> TCZ",
+      "inbound_hub": "LUM -> SHA_T2",
+      "arrival_time": "22:20",
+      "transfer_buffer_minutes": 180,
+      "min_safe_transfer_minutes": 120,
+      "late_arrival_hotel_notice_required": true
+    },
+    "road_and_vehicle_rules": {
+      "estimated_total_km": 760,
+      "estimated_in_car_hours_holiday": "18-22",
+      "powertrain_preference": "gasoline_or_erev_for_mountain_roads",
+      "insurance_checklist": {
+        "full_damage_waiver": true,
+        "recommended_third_party_liability_cny": 1000000,
+        "check_hidden_vehicle_swap_banner": true
+      }
+    },
+    "lodging_strategy": {
+      "segments": [
+        { "city": "腾冲", "nights": 5 },
+        { "city": "芒市", "nights": 2 }
+      ],
+      "total_hotel_changes": 1
+    },
+    "dining_rules": {
+      "verify_holiday_opening_by_phone": true,
+      "deduplicate_signature_dishes": true,
+      "require_indoor_backup_for_night_markets": true
+    },
+    "budget_range_cny": {
+      "min": 24000,
+      "max": 28500,
+      "currency": "CNY",
+      "includes_energy_and_insurance": true
+    },
+    "fallback_plans": [
+      {
+        "risk_node": "傣族古镇夜市 / 新玩厂夜市偶发降雨或口味不合",
+        "plan_b": "转入室内美食城或紧邻夜市的室内口碑正餐餐厅"
+      },
+      {
+        "risk_node": "火山地质公园热气球停飞",
+        "plan_b": "改为大小空山轻徒步与黑鱼河、柱状节理串联"
+      },
+      {
+        "risk_node": "高黎贡山森林防火严管期",
+        "plan_b": "仅走具备正规电子合同与报备的合规外围生态体验线路"
+      }
+    ],
+    "qa_status": "auto_pass"
+  },
+  {
+    "route_id": "route_island_whale_winter_demo",
+    "title": "2027 冬季北部湾（北海—涠洲岛）6 天 5 晚双人观鲸示范线路（脱敏）",
+    "date_range": {
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-28",
+      "nights": 5,
+      "holiday_tags": ["winter_whale_season", "pre_chunyun"]
+    },
+    "traveler_profile": {
+      "adults": 2,
+      "age_band": "middle_aged_and_young_adult",
+      "fitness_level": "light_to_moderate",
+      "taboo_tags": ["reject_unlicensed_private_boats", "limit_meal_volume_before_boarding"]
+    },
+    "hub_constraints": {
+      "route_type": "cross_airport_transfer_to_island",
+      "outbound_hub": "PVG_T1 -> SHA_T2 -> BHY",
+      "inbound_hub": "BHY -> SHA",
+      "arrival_time": "16:55",
+      "transfer_buffer_minutes": 465,
+      "min_safe_transfer_minutes": 240,
+      "recommended_city_rail": "上海市域机场线（约 40 分钟直达两场）"
+    },
+    "marine_or_weather_buffers": {
+      "last_ferry_time": "16:30",
+      "same_day_island_boarding_feasible": false,
+      "buffer_nights_on_mainland": 2,
+      "whale_watching_windows_count": 3,
+      "weather_refund_clause_required": true
+    },
+    "lodging_strategy": {
+      "segments": [
+        { "city": "北海市区（首夜防误船兼倒时差）", "nights": 1 },
+        { "city": "涠洲岛", "nights": 3 },
+        { "city": "北海市区（离岛防停航误机缓冲）", "nights": 1 }
+      ],
+      "total_hotel_changes": 2
+    },
+    "dining_rules": {
+      "verify_groupbuy_expiry_date": true,
+      "deduplicate_signature_dishes": true,
+      "example_conflict_guard": "白日梦融合餐厅选套餐时避开百香果排骨，防止与当晚星岸已购套餐撞菜"
+    },
+    "budget_range_cny": {
+      "min": 7100,
+      "max": 9300,
+      "currency": "CNY",
+      "includes_energy_and_insurance": true
+    },
+    "fallback_plans": [
+      {
+        "risk_node": "寒潮大风导致涠洲岛客运航线临时停航",
+        "plan_b": "提前 24 小时查海事公告，启用大陆侧缓冲夜并切换北海银滩/侨港/老街人文美食备选行程"
+      },
+      {
+        "risk_node": "首日观鲸未遇到布氏鲸或游客明显晕船",
+        "plan_b": "预留次日与第三日弹性窗口；晕船则将快艇班次按退改政策调整为平稳双层游艇"
+      }
+    ],
+    "qa_status": "auto_pass"
+  }
+]

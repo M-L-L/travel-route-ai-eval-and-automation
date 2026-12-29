@@ -1,0 +1,46 @@
+{
+  "required_keywords_text": [
+    "脱敏",
+    "Plan B"
+  ],
+  "forbidden_terms": [
+    "内部绝对隔离测试禁词_X9",
+    "100%看到鲸鱼",
+    "保证看到鲸鱼",
+    "核心区野线穿越推荐"
+  ],
+  "stale_claim_rules": [
+    {
+      "pattern": "火山.{0,8}热气球",
+      "allowed_if_line_contains": ["停飞", "暂停", "取消", "失效", "risk_node"],
+      "severity": "P0",
+      "reason": "提及火山热气球但未同步标注近年暂停/停飞警示"
+    },
+    {
+      "pattern": "2\\s*月.{0,10}银杏.{0,10}金黄",
+      "allowed_if_line_contains": ["失效", "落叶", "错季", "已落光", "不推荐", "切勿"],
+      "severity": "P0",
+      "reason": "2 月银杏村存在严重错季风险，禁止直接承诺金黄秋景"
+    }
+  ],
+  "privacy_checks": {
+    "block_cn_mobile": true,
+    "block_cn_id_card": true,
+    "block_serverchan_key": true,
+    "block_personal_email": true,
+    "allowed_email_domains": ["example.com", "users.noreply.github.com"],
+    "blocked_order_prefixes": ["112815", "261217", "124884", "124909"]
+  },
+  "format_checks": {
+    "check_unclosed_code_fence": true,
+    "disallowed_placeholders": ["undefined", "NaN", "FIXME_LEAK"]
+  },
+  "required_route_fields": [
+    "route_id",
+    "title",
+    "date_range",
+    "hub_constraints",
+    "budget_range_cny",
+    "fallback_plans"
+  ]
+}

@@ -1,0 +1,227 @@
+[
+  {
+    "poi_id": "yn_tc_ginkgo_village_001",
+    "name": "固东银杏村（示例脱敏样本）",
+    "region_code": "云南省-保山市-腾冲市",
+    "category": "scenic_spot",
+    "status": "seasonal_inactive",
+    "seasonality": {
+      "optimal_months": [11, 12],
+      "inactive_months": [1, 2, 3],
+      "note": "银杏最佳观赏期为每年 11 月中旬至 12 月上旬；2 月树叶已落光，仅剩古村石墙建筑"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": false,
+      "id_card_required": false
+    },
+    "holiday_overrides": {
+      "spring_festival": "村落全天开放，但核心赏秋景观失效，不建议作为冬季主推点位"
+    },
+    "sub_items_status": [
+      {
+        "item": "满村金黄银杏秋景",
+        "status": "seasonal_inactive",
+        "fallback": "替换为腾冲北海湿地冬春候鸟观光或司莫拉佤族村年俗体验"
+      }
+    ],
+    "official_booking_channels": [
+      "景区官方线下窗口及主流 OTA 正规授权入口"
+    ],
+    "health_safety_notes": [
+      "高原 2 月早晚温差大（约 5℃–18℃），注意防风保暖与防晒"
+    ],
+    "last_verified_at": "2026-12-16T16:15:00+08:00",
+    "verify_source": "multi_source_web",
+    "inspection_tier": "S"
+  },
+  {
+    "poi_id": "yn_tc_volcano_park_002",
+    "name": "腾冲火山地热国家地质公园（示例脱敏样本）",
+    "region_code": "云南省-保山市-腾冲市",
+    "category": "scenic_spot",
+    "status": "active",
+    "seasonality": {
+      "optimal_months": [1, 2, 3, 4, 10, 11, 12],
+      "inactive_months": [],
+      "note": "旱季晴天率高，适合徒步登火山口与观景"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": false,
+      "id_card_required": false
+    },
+    "holiday_overrides": {
+      "spring_festival": "正常开放，高峰期建议早场入园避开拥堵排队"
+    },
+    "sub_items_status": [
+      {
+        "item": "园区热气球系留体验",
+        "status": "suspended",
+        "note": "近年多方核查处于暂停/取消状态，严禁作为确定性必玩体验写入主行程",
+        "fallback": "保留大小空山徒步与景区观光车游览，串联周边柱状节理与黑鱼河"
+      }
+    ],
+    "official_booking_channels": [
+      "景区官方售票窗口及主流 OTA 授权店铺"
+    ],
+    "health_safety_notes": [
+      "火山口台阶较陡，中老年同行可按体能选择电瓶车与平缓路段"
+    ],
+    "last_verified_at": "2026-12-17T19:50:00+08:00",
+    "verify_source": "multi_source_web",
+    "inspection_tier": "A"
+  },
+  {
+    "poi_id": "yn_bs_gaoligong_reserve_003",
+    "name": "高黎贡山国家级自然保护区（示例脱敏样本）",
+    "region_code": "云南省-保山市-隆阳区/腾冲市",
+    "category": "nature_reserve",
+    "status": "restricted",
+    "seasonality": {
+      "optimal_months": [10, 11, 12, 1, 2, 3, 4],
+      "inactive_months": [],
+      "note": "干季适宜合规生态科普，但同时叠加森林草原高火险期"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": true,
+      "fire_season_window": "11-15 至次年 06-15",
+      "core_zone_entry_allowed": false,
+      "buffer_or_experiment_requirement": "严禁擅入核心区及非法穿越；合规外围生态旅游区须在防火检查卡点实名登记、扫码并收缴火种"
+    },
+    "holiday_overrides": {
+      "spring_festival": "执行森林防火严管等级，严禁任何野外用火与非正规野线带路"
+    },
+    "sub_items_status": [
+      {
+        "item": "核心区野线穿越/露营",
+        "status": "closed",
+        "fallback": "改为依法开放的生态旅游区轻徒步或有正规电子合同与报备的合规林区体验"
+      }
+    ],
+    "official_booking_channels": [
+      "保山管护局/腾冲分局官方政策核验 + 具备资质的正规旅行社生态线路"
+    ],
+    "health_safety_notes": [
+      "严禁携带打火机等火种进入林区",
+      "林区昼夜温差显著且山路多弯，建议配备防滑徒步鞋与防风外套"
+    ],
+    "last_verified_at": "2026-12-16T16:15:00+08:00",
+    "verify_source": "official_notice",
+    "inspection_tier": "S"
+  },
+  {
+    "poi_id": "yn_ms_hongli_market_004",
+    "name": "芒市宏利综合市场（示例脱敏样本）",
+    "region_code": "云南省-德宏州-芒市",
+    "category": "market",
+    "status": "active",
+    "seasonality": {
+      "optimal_months": [1, 2, 3, 11, 12],
+      "inactive_months": [],
+      "note": "冬季为草莓、青枣、释迦、沃柑等热带/亚热带鲜果丰收季"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": false,
+      "id_card_required": false
+    },
+    "holiday_overrides": {
+      "lunar_new_year_eve": "除夕当天约 15:30–16:00 后大量摊贩提前收摊返家，须安排上午或早午间游览",
+      "spring_festival_day1": "初一部分摊位休市，建议优先安排在返程前日或腊月廿八早市"
+    },
+    "sub_items_status": [
+      {
+        "item": "鲜果航空托运打包服务",
+        "status": "active",
+        "note": "可使用泡沫箱与冰袋随托运行李运输，严禁携带干冰，锂电池及充电宝须随身携带"
+      }
+    ],
+    "official_booking_channels": [
+      "线下开放市场，无需门票预约"
+    ],
+    "health_safety_notes": [
+      "高温午间注意将鲜果泡沫箱停放于阴凉地库或覆盖隔热层"
+    ],
+    "last_verified_at": "2026-12-16T16:16:00+08:00",
+    "verify_source": "multi_source_web",
+    "inspection_tier": "S"
+  },
+  {
+    "poi_id": "gx_bh_nanwan_marine_park_005",
+    "name": "涠洲岛南湾海洋运动公园（官方观鲸登船基地示例）",
+    "region_code": "广西壮族自治区-北海市-海城区（涠洲岛）",
+    "category": "marine_activity",
+    "status": "active",
+    "seasonality": {
+      "optimal_months": [12, 1, 2, 3, 4],
+      "inactive_months": [5, 6, 7, 8, 9, 10],
+      "note": "1–3 月为布氏鲸活跃黄金期；但冬季冷空气大风可能导致海况停航，须预留缓冲窗口"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": false,
+      "id_card_required": true,
+      "mandatory_boarding_sop": "唯一官方正规登船点；须提前到场参加文明观鲸科普培训、签署承诺书并盖章领取救生衣与讲解耳机"
+    },
+    "holiday_overrides": {
+      "winter_gale_alert": "如遇海事部门发布大风停航通知，官方渠道全额退款；严禁承诺 100% 看到野生鲸鱼或搭乘违规渔民私船"
+    },
+    "sub_items_status": [
+      {
+        "item": "双层豪华游艇",
+        "status": "active",
+        "note": "船体平稳空间大，优先推荐给中老年及易晕船游客"
+      },
+      {
+        "item": "高速观鲸快艇",
+        "status": "active",
+        "note": "机动性强但颠簸感更重，如首日晕船应按退改规则改换游艇"
+      }
+    ],
+    "official_booking_channels": [
+      "官方合作小程序「嗯噢哇」（示例核验：12 月 31 日统一上架当季官方船次）",
+      "主流 OTA 平台带「官方授权/景区直营」标识店铺",
+      "南湾海洋运动公园现场售票窗口"
+    ],
+    "health_safety_notes": [
+      "出海前保持六七分饱、清淡饮食，提前备好口服晕船药、姜糖、温水与防风保暖衣物"
+    ],
+    "last_verified_at": "2026-12-27T16:23:00+08:00",
+    "verify_source": "official_phone",
+    "inspection_tier": "S"
+  },
+  {
+    "poi_id": "yn_tc_rehai_hotspring_006",
+    "name": "腾冲热海浴谷温泉片区（示例脱敏样本）",
+    "region_code": "云南省-保山市-腾冲市",
+    "category": "hot_spring",
+    "status": "active",
+    "seasonality": {
+      "optimal_months": [1, 2, 3, 11, 12],
+      "inactive_months": [],
+      "note": "冬季避寒康养核心体验"
+    },
+    "policy_restrictions": {
+      "fire_season_restricted": false,
+      "id_card_required": true
+    },
+    "holiday_overrides": {
+      "spring_festival": "客流高峰期建议提前锁定官方或正规 OTA 随时退保底联票，核对是否含游览车"
+    },
+    "sub_items_status": [
+      {
+        "item": "高浓度天然硫磺温泉",
+        "status": "active",
+        "note": "建议安排「泡汤日—休整日—泡汤日」节奏，避免连续多日过度浸泡"
+      }
+    ],
+    "official_booking_channels": [
+      "景区官方小程序与主流 OTA 正规旗舰店（避免轻信极低价非官方二手代订）"
+    ],
+    "health_safety_notes": [
+      "单次浸泡不超过 15 分钟并及时补水",
+      "严禁空腹、饱餐 1 小时内或饮酒后泡汤",
+      "硫磺泉后须用清水彻底冲洗并涂抹保湿乳"
+    ],
+    "last_verified_at": "2026-12-18T10:30:00+08:00",
+    "verify_source": "platform_order",
+    "inspection_tier": "A"
+  }
+]
